@@ -993,3 +993,113 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: ego-beauty */
+/* EGO — «Pop-красота»: персик, стикеры, толстые контуры, офсетные тени */
+body.site-ego-beauty{--radius:26px;--accent-deep:#A9395C;--accent:#E9839A;--bg:#FCEFEA;--blush:#F9DFE0;--blush-strong:#F3C6CE}
+
+/* точечный фон */
+body.site-ego-beauty{background-color:#FCF0EB;background-image:radial-gradient(rgba(169,57,92,.085) 1.4px,transparent 1.6px);background-size:22px 22px}
+body.site-ego-beauty::before{opacity:.55}
+
+/* шапка */
+body.site-ego-beauty .site-header.is-scrolled{background:rgba(252,239,234,.94);box-shadow:0 2px 0 var(--ink)}
+body.site-ego-beauty .nav a{font-weight:600}
+body.site-ego-beauty .btn{border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--accent);border-radius:999px}
+body.site-ego-beauty .btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--accent)}
+body.site-ego-beauty .btn--light{box-shadow:3px 3px 0 var(--ink)}
+body.site-ego-beauty .btn-ico{border-radius:50%}
+
+/* заголовки: волнистое подчёркивание и плашки-стикеры */
+body.site-ego-beauty .eyebrow{padding:6px 13px;border:1.5px solid var(--ink);border-radius:99px;background:var(--accent-soft);color:var(--ink);letter-spacing:.12em}
+body.site-ego-beauty .eyebrow::before{display:none}
+body.site-ego-beauty .section-title{font-family:var(--font-display);font-weight:700;letter-spacing:-.04em;line-height:1.02}
+body.site-ego-beauty .section-title em{font-style:normal;color:var(--accent-deep);text-decoration:underline wavy var(--accent);text-decoration-thickness:2px;text-underline-offset:8px}
+body.site-ego-beauty .script{color:var(--accent-deep)}
+
+/* герой-коллаж: чуть более квадратные углы и живая тень */
+body.site-ego-beauty .hero--collage .hv-main{border-radius:26px;box-shadow:10px 10px 0 var(--accent-soft)}
+body.site-ego-beauty .hero--collage .hv-sm-1{border-radius:18px;border:4px solid #fff}
+body.site-ego-beauty .hero--collage .hv-sm-2{border:4px solid #fff}
+
+/* «О студии»: строки-карточки со стикерной тенью */
+body.site-ego-beauty .f-list{gap:10px}
+body.site-ego-beauty .f-row{border:1.5px solid var(--ink);border-radius:16px;padding:12px 14px;background:#fff;box-shadow:4px 4px 0 var(--blush-strong)}
+body.site-ego-beauty .f-row:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--blush-strong)}
+
+/* бегущая строка — тёмная лента с пунктирными швами */
+body.site-ego-beauty .marquee{background:var(--deep);padding:22px 0;border-top:2px dashed #F6B5C4;border-bottom:2px dashed #F6B5C4}
+body.site-ego-beauty .mq-t{font-family:var(--font-display);font-weight:700;font-size:clamp(1.7rem,3.5vw,3.2rem);line-height:1.1;letter-spacing:-.025em;text-transform:uppercase;color:#FBF0ED}
+body.site-ego-beauty .mq-t--it{color:#F8B6C5;font-style:normal}
+body.site-ego-beauty .mq-t--out{color:transparent;-webkit-text-stroke:1.2px #FBF0ED}
+body.site-ego-beauty .mq-t--script{font-family:var(--font-script);color:#FFD6DF;text-transform:none;letter-spacing:0}
+body.site-ego-beauty .mq-chip{width:clamp(46px,5vw,72px);aspect-ratio:1;border:2px solid #FBF0ED;border-radius:50%;box-shadow:none}
+body.site-ego-beauty .mq-star{color:#F8B6C5;animation-duration:7s}
+
+/* услуги — карточки-стикеры */
+body.site-ego-beauty .tab{border:1.5px solid var(--ink);border-radius:999px;background:#fff;font-weight:600;box-shadow:3px 3px 0 var(--accent-soft)}
+body.site-ego-beauty .tab:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--accent-soft);color:var(--ink)}
+body.site-ego-beauty .tab.is-active{background:var(--deep);color:#FBF0ED;border-color:var(--ink);box-shadow:3px 3px 0 var(--accent)}
+body.site-ego-beauty .price-grid{gap:10px 14px}
+body.site-ego-beauty .price-row{padding:12px 14px;border:1.5px solid var(--line-strong);border-radius:14px;background:#fff;margin:0}
+body.site-ego-beauty .price-row:hover{padding-left:14px;border-color:var(--ink);color:var(--ink);transform:translateY(-2px) rotate(-.4deg);box-shadow:3px 3px 0 var(--blush-strong)}
+body.site-ego-beauty .pr-lead{border-bottom:0;position:static}
+body.site-ego-beauty .pr-price{font-weight:700}
+
+/* калькулятор / визит */
+body.site-ego-beauty .calc-item{border:1.5px solid var(--ink);border-radius:16px;background:#fff;box-shadow:3px 3px 0 var(--blush-strong)}
+body.site-ego-beauty .calc-item:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--blush-strong);border-color:var(--ink)}
+body.site-ego-beauty .calc-item:has(input:checked){background:var(--surface);border-color:var(--ink);box-shadow:3px 3px 0 var(--accent)}
+body.site-ego-beauty .ci-box{border:2px solid var(--ink);border-radius:50%;background:#fff}
+body.site-ego-beauty .calc-item input:checked ~ .ci-box{background:var(--accent-deep);border-color:var(--ink)}
+body.site-ego-beauty .calc-card{border-radius:24px;border:1.5px solid var(--ink);box-shadow:6px 6px 0 var(--accent-soft)}
+body.site-ego-beauty .cc-total{font-family:var(--font-display);font-weight:700}
+body.site-ego-beauty .link-more{font-weight:700}
+
+/* галерея — полароиды */
+body.site-ego-beauty .gal{gap:24px 18px;padding:12px 2px 4px}
+body.site-ego-beauty .gal .gal-item{border-radius:10px;border:5px solid #fff;padding:5px 5px 22px;background:#fff;box-shadow:0 16px 28px -18px rgba(47,27,33,.5)}
+body.site-ego-beauty .gal .gal-item[data-reveal]{transform:rotate(-1.4deg)}
+body.site-ego-beauty .gal .gal-item[data-reveal]:nth-child(even){transform:rotate(1.4deg)}
+body.site-ego-beauty .gal .gal-item[data-reveal].is-in:hover{transform:rotate(0deg) translateY(-6px) scale(1.015);box-shadow:0 24px 36px -18px rgba(47,27,33,.55)}
+body.site-ego-beauty .gal-item img{border-radius:5px}
+body.site-ego-beauty .gal-item::after{inset:5px 5px 22px;border-radius:5px;opacity:.8}
+body.site-ego-beauty .gal-cap{opacity:1;transform:none;left:14px;right:14px;bottom:28px;font-family:var(--font-script);font-size:20px;font-weight:400}
+body.site-ego-beauty .gal-cap i{display:none}
+
+/* отзывы — речевые пузыри */
+body.site-ego-beauty .review{border-radius:22px 22px 22px 6px;border:1.5px solid var(--ink);background:#fff;box-shadow:4px 4px 0 var(--accent-soft)}
+body.site-ego-beauty .review:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--accent-soft)}
+body.site-ego-beauty .rail-btn{border:1.5px solid var(--ink);background:#fff}
+body.site-ego-beauty .rail-btn:hover{background:var(--accent);color:var(--ink);border-color:var(--ink)}
+body.site-ego-beauty .rail-dot{border-radius:3px}
+
+/* FAQ — толстые линейки и цветной плюс */
+body.site-ego-beauty .acc{border-top:2px solid var(--ink)}
+body.site-ego-beauty .acc-item{border-bottom:1.5px solid var(--ink)}
+body.site-ego-beauty .acc-q{font-family:var(--font-body);font-weight:600;font-size:clamp(1rem,1.25vw,1.14rem);letter-spacing:-.005em}
+body.site-ego-beauty .acc-ico{border:1.5px solid var(--ink);background:#fff}
+body.site-ego-beauty .acc-item.is-open .acc-ico{background:var(--accent);color:#fff;border-color:var(--ink)}
+body.site-ego-beauty .faq-aside-note{border:1.5px solid var(--ink);border-radius:18px;background:#fff;box-shadow:4px 4px 0 var(--accent-soft)}
+
+/* запись — карточка со стикерной тенью */
+body.site-ego-beauty .form-card{border:2px solid var(--ink);border-radius:24px;background:#fff;box-shadow:8px 8px 0 var(--accent-soft);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.site-ego-beauty .field label{color:var(--ink);letter-spacing:.12em}
+body.site-ego-beauty .input{border:1.5px solid var(--line-strong);border-radius:14px;background:var(--bg)}
+body.site-ego-beauty .input:focus{border-color:var(--ink);box-shadow:0 0 0 3px var(--accent-soft)}
+body.site-ego-beauty .chip{border:1.5px solid var(--ink);border-radius:999px;background:#fff}
+body.site-ego-beauty .chip:has(input:checked){background:var(--deep);border-color:var(--ink)}
+body.site-ego-beauty .c-row{border-bottom:1.5px dashed var(--line-strong)}
+
+/* подвал */
+body.site-ego-beauty .site-footer{border-radius:32px 32px 0 0;background:var(--deep)}
+body.site-ego-beauty .foot-mark{font-family:var(--font-display);font-weight:800;letter-spacing:-.06em;-webkit-text-stroke:1.2px rgba(246,228,225,.26)}
+body.site-ego-beauty .foot-soc a{border:1.5px solid rgba(246,228,225,.35)}
+
+@media (max-width:640px){
+  body.site-ego-beauty .gal{gap:16px 10px}
+  body.site-ego-beauty .gal .gal-item[data-reveal],
+  body.site-ego-beauty .gal .gal-item[data-reveal]:nth-child(even){transform:none}
+  body.site-ego-beauty .form-card{box-shadow:5px 5px 0 var(--accent-soft)}
+  body.site-ego-beauty .marquee{padding:16px 0}
+}
